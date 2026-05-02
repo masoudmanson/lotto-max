@@ -45,7 +45,7 @@ function App() {
         init={particlesInit} 
         options={{ 
           background: { 
-            color: "#23177b", 
+            color: "red", 
           }, 
           fpsLimit: 60, 
           particles: { 

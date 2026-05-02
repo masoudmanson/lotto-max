@@ -4,7 +4,7 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
-  background-color: #0f52ba;
+  background-color: red;
   font-family: "Inter";
 }
 
@@ -16,7 +16,7 @@ body {
 
 @media screen and (max-width: 400px) {
   body {
-    background-color: white;
+    background-color: red;
   }
 
   #root {
